@@ -1,6 +1,6 @@
 # Watercolor theme for ARGVUS
 
-ARGVUS Light theme, `watercolor`, with its Sticky and Float layouts.
+ARGVUS Light theme, `watercolor`, with its Sticky and Spaced layouts.
 
 ## Theme identity
 
