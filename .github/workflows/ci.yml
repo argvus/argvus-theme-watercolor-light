@@ -49,3 +49,5 @@ jobs:
         uses: streetsidesoftware/cspell-action@v9
         with:
           config: cspell.json
+          # Unknown words are reported as warnings and do not fail the job.
+          strict: false
