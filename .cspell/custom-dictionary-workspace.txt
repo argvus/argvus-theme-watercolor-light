@@ -71,3 +71,16 @@ srcinfo
 mapfile
 orbitbits
 ORBITBITS
+checkdepends
+colour
+colours
+davidanson
+pathlib
+pycache
+rrggbb
+rrggbbaa
+startswith
+timonwong
+tomllib
+watercolour
+yzhang
