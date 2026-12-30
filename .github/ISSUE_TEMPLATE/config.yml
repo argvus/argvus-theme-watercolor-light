@@ -5,5 +5,5 @@ contact_links:
     url: https://github.com/orgs/argvus/discussions
     about: Ask questions and discuss ideas.
   - name: Report a security vulnerability
-    url: https://github.com/argvus/argvus-theme-watercolor/security/policy
+    url: https://github.com/argvus/argvus-theme-watercolor-light/security/policy
     about: Report vulnerabilities privately, do not open a public issue.

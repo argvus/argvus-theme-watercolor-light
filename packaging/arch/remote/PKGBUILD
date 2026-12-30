@@ -5,7 +5,7 @@ pkgver=0.1.0
 pkgrel=1
 pkgdesc="Watercolor theme for ARGVUS"
 arch=('any')
-url="https://github.com/argvus/argvus-theme-watercolor"
+url="https://github.com/argvus/argvus-theme-watercolor-light"
 license=('GPL-3.0-only')
 depends=(
   'argvus'

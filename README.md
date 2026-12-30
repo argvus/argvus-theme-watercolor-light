@@ -9,7 +9,7 @@ ARGVUS Light theme, `watercolor`, with its Sticky and Spaced layouts.
 | Theme ID | `watercolor` |
 | Display name | Watercolor |
 | Mode | `light` |
-| Package | `argvus-theme-watercolor` |
+| Package | `argvus-theme-watercolor-light` |
 | Wallpaper | `/usr/share/backgrounds/argvus/abstract/light/watercolor-abstract-light.jxl` |
 | Default highlight | `#1A639C` |
 
