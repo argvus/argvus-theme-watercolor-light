@@ -1,16 +1,19 @@
 #!/bin/bash
 # Maintainer: William C. Canin <william.costa.canin@gmail.com>
 pkgname=argvus-theme-watercolor-light
-pkgver=0.1.0
+pkgver=0.1.1
 pkgrel=1
 pkgdesc="Watercolor theme for ARGVUS"
 arch=('any')
-url="https://github.com/argvus/argvus"
+url="https://github.com/argvus/argvus-theme-watercolor-light"
 license=('GPL-3.0-only')
 depends=(
   'argvus'
   'argvus-appearance>=0.1.0'
 )
+# The former name of this theme.
+replaces=('argvus-theme-watercolor')
+conflicts=('argvus-theme-watercolor')
 options=('!debug')
 source=("${pkgname}-${pkgver}.tar.gz")
 sha256sums=()
